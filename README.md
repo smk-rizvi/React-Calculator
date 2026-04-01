@@ -1,6 +1,46 @@
-# Getting Started with Create React App
+# React Calculator
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple, interactive calculator built with React. Perform basic arithmetic operations including addition, subtraction, multiplication, and division.
+
+## Features
+
+- **Basic Operations**: Addition, subtraction, multiplication, and division
+- **Decimal Support**: Handle decimal numbers and floating-point calculations
+- **Clear Display**: Easy-to-read display showing current input and results
+- **User-Friendly Interface**: Intuitive button layout for smooth interaction
+
+## Tech Stack
+
+- **React 19.2.4** - JavaScript library for building user interfaces
+- **React Scripts 5.0.1** - Build tool for React applications
+- **React Testing Library** - Testing utilities for React components
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm (v6 or higher)
+
+### Installation
+
+1. Clone the repository:
+```bash
+git clone <repository-url>
+cd react_calculator
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Start the development server:
+```bash
+npm start
+```
+
+The calculator will open at [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Available Scripts
 
@@ -18,6 +58,38 @@ You may also see any lint errors in the console.
 
 Launches the test runner in the interactive watch mode.\
 See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+
+### `npm build`
+
+Builds the app for production in the `build` folder.
+
+## Usage
+
+1. Click number buttons to input values
+2. Click an operator button (+, -, *, /)
+3. Enter the second number
+4. Click the equals button (=) to see the result
+5. Click Clear (C) to reset the calculator
+
+## Project Structure
+
+```
+src/
+├── App.js           # Main calculator component
+├── App.css          # Styles for the calculator
+├── App.test.js      # Tests for the App component
+├── index.js         # Entry point
+├── index.css        # Global styles
+└── setupTests.js    # Test configuration
+```
+
+## License
+
+This project is open source and available under the MIT License.
+
+---
+
+Built with [Create React App](https://github.com/facebook/create-react-app).
 
 ### `npm run build`
 
